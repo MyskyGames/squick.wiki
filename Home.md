@@ -4,20 +4,6 @@ A highly scalable, high-performance, high-availability, cross-platform (Windows,
 
 
 
-## Server-side architecture
-
-Connections
-
-![img](F:\PWNSKY\Github\squick\docs\images\object_connections.png)
-
-RPC communication method between servers
-
-<img src="./docs/images/server_to_server_rpc.png" alt="img" style="zoom: 33%;" />
-
-
-
-
-
 ## Quick Start
 
 [Windows](https://github.com/pwnsky/squick/wiki/Develop-on-windows)

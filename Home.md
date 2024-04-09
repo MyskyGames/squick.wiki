@@ -10,8 +10,8 @@ A highly scalable, high-performance, high-availability, cross-platform (Windows,
 
 [Windows](https://github.com/pwnsky/squick/wiki/Develop-on-windows)
 
-[Linux](./Develop on windows.md)
+[Linux](https://github.com/pwnsky/squick/wiki/Develop-on-linux)
 
-[MacOS](./Develop on macos.md)
+[MacOS](https://github.com/pwnsky/squick/wiki/Develop-on-macos)
 
-[Docker](./Develop on docker.md)
+[Docker](https://github.com/pwnsky/squick/wiki/Develop-on-docker)

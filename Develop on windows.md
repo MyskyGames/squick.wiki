@@ -1,40 +1,62 @@
 ## Develop on Windows
 
-It is recommended for development to use Virsual Studio 2022 above editor and Vscode under the Windows platform to write code. This tool is also used for code debugging. Under Windows, the third-party library only has a Debug version.
+It is recommended for development to use **Virsual Studio 2022** above editor and **VS code** under the Windows platform to write code. This tool is also used for code debugging. It's very useful! But under windows development, the third-party library only has a Debug version.
 
-### Use Virtual Stuio for development
+
+
+## Step 1. Prepare for the squick development
 
 Before development, you need to download the corresponding toolkit, as follows:
 
-#### Download the base package and install it
+### Virsual Studio
 
-**cmake**
+Download link: https://visualstudio.microsoft.com/
+
+Download latest Virtual Stduio version, such as Virsual Studio 2022. then install it.
+
+Make sure you have installed the **Desktop development with C++** workloads in virsual studio installer.
+
+
+
+### cmake
 
 Download link: https://cmake.org/download/
 
 When clicking Install, remember to select the Add environment variables option.
 
-**python3**
+
+
+### python3
 
 Download link: https://www.python.org/downloads/windows/
 
 When clicking Install, remember to select the Add environment variables option.
 
-### 1. Third-party library
-
-Copy the build under https://github.com/pwnsky/SquickThirdPartyBuild/tree/main/Windows/ to the {project_path}/third_party directory, so that you can't compile the third-party source code by yourself.
 
 
-### 2 sqkctl tool compilation
+### Step 2.  Install third-party library
 
-First, when compiling for the first time, compile the sqkctl tool first, enter the tool directory ({project_path}/tools), and click build_sqkctl.bat to compile. After compilation, click generate_config.bat to generate the corresponding configuration file and code file. Run register_env.bat with administrator privileges to register squick's environment variables (note: the rest of the scripts are run with normal privileges, only register_env.bat requires administrator privileges).
+Enter the **tools** directory, Click the script **clone_thirdparty_build.bat**
+
+If your network cannot clone from github, you can use browser to download it. for example:
+
+Copy the entire **build** directory from https://github.com/pwnsky/squick-thirdparty-build/tree/main/Windows to the **{project_path}/third_party** directory.
+
+so that you can't compile the third-party source code by yourself.
 
 
-### 3. Main project compilation
 
-After compiling or processing third-party dependent libraries, you can directly compile the main project source code.
+### Step 3. sqkctl tool compilation
 
-Then click generate_vs_project.bat to generate the vs project project under {project_path}/cache, open {project_path}/cache/Project.sln to compile all. Set the squick_exe project as the startup item and modify the debugging working directory to {project_path}/bin. You can also set corresponding parameters to debug different servers. Then you can use VS to start and debug all servers.
+First, when compiling for the first time, compile the sqkctl tool first, enter the tool directory {project_path}/tools, and click **build_sqkctl.bat** to compile. After compilation, click **generate_config.bat** to generate the corresponding configuration file and code file. 
+
+Run **register_env.bat** with administrator privileges to register squick's environment variables (note: the rest of the scripts are run with normal privileges, only register_env.bat requires administrator privileges).
+
+
+
+### Step 4. Main project compilation
+
+Then click **generate_vs_project.bat** in the **tools** directory to generate the vs project project, It will auto show explore, you can use Virsual Studio to open **{project_path}/cache/Project.sln**. Just compile all projects.  You can use **build_squick.bat** auto compile all projects.
 
 After compilation is completed, the file directory is roughly as follows:
 
@@ -54,47 +76,21 @@ bin
 
 
 
-### Start the squick
+### Step 5. Start the squick
 
-在 {project_path}/deploy目录下，单个进程启动所有服务器命令如下：
+If you use virsual studio editor, you just click **Windows Local Debugger** to run squick program
 
-linux执行
+Also you can only run the program click **start.bat** in **{project_path}/script/** directory
 
-```bash
-bash ./single_start.sh
-```
-
-window执行
-
-```
-single_start.bat
-```
-
-看到了启动各个服务器的界面，说明你已经完成编译以及启动了。
-
-除此之外，还支持命令启动独立的服务器，比如：
-
-```
-squick plugin=master.xml server=master id=3
-```
+If you wanna stop all squick process, just click **stop_all.bat**
 
 
 
-### Pack
+### Step 6. Package the squick project
 
-Packaging can be divided into Windows packaging and Linux packaging
+Package to mini program for others to testing use.
 
-#### Windows
-
-点击generate_deploy.bat
-
-### Linux
-
-```
-bash generate_deploy.sh
-```
+Just click **generate_deploy.bat**
 
 
-After running, all packaged files will be saved under {project_path}/deploy directory.
-
-
+After running, all packaged files will be saved under **{project_path}/deploy** directory.

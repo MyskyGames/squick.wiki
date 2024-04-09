@@ -31,8 +31,6 @@ git cmake unzip automake make g++ libtool libreadline-dev libncurses-dev pkg-con
 
 ## Step 2. Compile the squick project
 
-进入到cd {project_path}/tools
-
 **Compile third-party libraries**
 
 ```sh
@@ -85,7 +83,7 @@ Seeing the interface for starting each server indicates that you have completed 
 
 Package to mini program for others to testing or docker images uses.
 
-Just run**generate_deploy.sh** in {project_path}/tools directory.
+Just run **generate_deploy.sh** in **{project_path}/tools** directory.
 
 
 After running, all packaged files will be saved under **{project_path}/deploy** directory.

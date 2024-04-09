@@ -1,4 +1,4 @@
-## Develop on Windows
+## Intro
 
 It is recommended for development to use **Virsual Studio 2022** above editor and **VS code** under the Windows platform to write code. This tool is also used for code debugging. It's very useful! But under windows development, the third-party library only has a Debug version.
 

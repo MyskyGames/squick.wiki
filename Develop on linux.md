@@ -79,7 +79,7 @@ Seeing the interface for starting each server indicates that you have completed 
 
 
 
-### Step 4. Package the squick project
+## Step 4. Package the squick project
 
 Package to mini program for others to testing or docker images uses.
 

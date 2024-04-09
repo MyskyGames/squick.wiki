@@ -8,7 +8,7 @@ A highly scalable, high-performance, high-availability, cross-platform (Windows,
 
 ## Quick Start
 
-[Windows](./Develop on windows.md)
+[Windows](https://github.com/pwnsky/squick/wiki/Develop-on-windows)
 
 [Linux](./Develop on windows.md)
 

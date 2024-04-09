@@ -98,20 +98,3 @@ bash generate_deploy.sh
 After running, all packaged files will be saved under {project_path}/deploy directory.
 
 
-
-
-
-## Develop on linux
-
-
-
-
-
-## Develop on macOS
-
-
-
-
-
-## Develop on docker
-

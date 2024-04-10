@@ -1,10 +1,19 @@
 ## Intro
 
-The database involves four types of databases, and the responsibilities of these three databases, mysql, mongodb, redis, and clickhouse, are also different. To build a database, it is recommended to use docker to create a database instance. If docker is not installed, please install it through the package management command under your branch.
+The database involves four types of databases, and the responsibilities of these three databases, mysql, mongodb, redis, and clickhouse, are also different. To build a database, it is recommended to use docker to create a database instance. This is example use docker to quickly create databases, If the docker is not installed, please install it in your system.
+
+Windows or Mac: https://www.docker.com/products/docker-desktop/
+
+Linux: 
+
+```bash
+# sudo apt install docker # for ubuntu, debian
+# sudo pacman -S docker # for arch linux
+```
 
 
 
-### Create Mysql player account database
+## Create Mysql player account database
 
 Responsible for login and player account data. This database uses the latest version of mysql8.
 
@@ -23,7 +32,7 @@ Copy and paste the sql code to execute
 
 
 
-### Create Mongo game database
+## Create Mongo game database
 
 Responsible for stores player data in the game.
 
@@ -35,7 +44,7 @@ docker run -d --restart always --name squick_db_mongo_1 -p 10410:27017 -e MONGO_
 
 
 
-### Create Redis cache database
+## Create Redis cache database
 
 Responsible for caching data between Squick servers
 
@@ -45,7 +54,7 @@ docker run -d --restart always --name squick_db_redis_1 -p 10420:6379 redis:7.0 
 
 
 
-### Create Clickhouse log database
+## Create Clickhouse log database
 
 Responsible for recording server logs, game logs, buried point data, etc.
 

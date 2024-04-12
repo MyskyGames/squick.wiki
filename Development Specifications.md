@@ -1,5 +1,7 @@
 ## C++
 
+ref: https://google.github.io/styleguide/cppguide.html
+
 Mainly follow Google naming conventions
 
 ### File name
@@ -40,10 +42,6 @@ class MyClass {
 	int num_entries_;
 };
 ```
-
-
-
-ref: https://blog.csdn.net/zhoumoon/article/details/106816331
 
 
 

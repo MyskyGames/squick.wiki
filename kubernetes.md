@@ -73,6 +73,13 @@ go install sigs.k8s.io/kind@v0.20.0
 kind create cluster
 ```
 
+如果拉取不到镜像，可通过国内代理拉取
+
+```
+docker pull m.daocloud.io/docker.io/kindest/node:v1.27.3
+kind create cluster --name kind --image m.daocloud.io/docker.io/kindest/node:v1.27.3
+```
+
 #### kubectl
 
 ref: https://kubernetes.io/docs/tasks/tools/install-kubectl-windows/
@@ -153,8 +160,3 @@ kubectl apply -f master.yaml
 kubectl logs squick-node-0
 kubectl get pods
 ```
-
-
-
-
-
